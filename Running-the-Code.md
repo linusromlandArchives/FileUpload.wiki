@@ -7,4 +7,4 @@ Run `npm i` to install required dependencies. Then you could start the server us
 -  `npm run oneStart` (This will start the server with node)
 -  `npm run devStart` (This will start the server with nodemon)
 
-You can also change setting with `.env`. For more information check `.env File`
+You can also change setting with `.env`. For more information check [`.env File`](https://github.com/linusromland/FileUpload/wiki/.env-File)
